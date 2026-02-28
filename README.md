@@ -1,9 +1,6 @@
-<!-- Dynamic Welcome Text -->
-<h1 align="center">
-  <marquee behavior="alternate" direction="left" scrollamount="6">
-    👋 Welcome, my name is Arjun!
-  </marquee>
-</h1>
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Hi+👋+I'm+Arjun+Kale;Welcome+to+my+GitHub+Profile!&center=true&width=380&height=50">
+</div>
 
 ---
 
