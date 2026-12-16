@@ -1,0 +1,624 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="515" viewBox="0 0 1000 515" font-size="16" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" role="img" aria-label="Arjun Kale, AI Engineer. Computer Science, class of 2028. Languages: Python, TypeScript, Rust, Kotlin, C++. Projects: HyperLink, Voxy, SatQuery, A.E.G.I.S, DreamVision. 15 public repos, 253 commits, 97 followers.">
+<title>Arjun Kale, AI Engineer. Computer Science, class of 2028. Languages: Python, TypeScript, Rust, Kotlin, C++. Projects: HyperLink, Voxy, SatQuery, A.E.G.I.S, DreamVision. 15 public repos, 253 commits, 97 followers.</title><style>text, tspan { white-space: pre; }.text { fill: #24292f; } .key { fill: #953800; } .value { fill: #0a3069; }.add { fill: #1a7f37; } .del { fill: #cf222e; } .cc { fill: #c2cfde; }.f { opacity: 0; animation: frame 3.6s step-end infinite; }@keyframes frame { 0% { opacity: 1; } 4.1667% { opacity: 0; } 100% { opacity: 0; } }@media (prefers-reduced-motion: reduce) { .f { animation: none; } .f0 { opacity: 1; } }</style>
+<rect width="1000" height="515" rx="15" fill="#f6f8fa"/>
+<text class="text f f0" style="animation-delay: 0.00s">
+<tspan x="15" y="30">                      +</tspan>
+<tspan x="15" y="50">                         +.          .</tspan>
+<tspan x="15" y="70">   .+</tspan>
+<tspan x="15" y="90">                                    +</tspan>
+<tspan x="15" y="110">                    .+</tspan>
+<tspan x="15" y="130">             .         ...  ..</tspan>
+<tspan x="15" y="150">            ..,,.,,,,,:::,,,..</tspan>
+<tspan x="15" y="170">         .,,::i@@@@@@@@0Cfi:.</tspan>
+<tspan x="15" y="190">        ..,;@@@@      @@@@t:,..</tspan>
+<tspan x="15" y="210">       .,:1@@            @@t;,.</tspan>
+<tspan x="15" y="230">      ..:i@                @1:,..</tspan>
+<tspan x="15" y="250">    ..,:1C@                @Li:,.</tspan>
+<tspan x="15" y="270">   ..,:;t0@                @@L1;:,..</tspan>
+<tspan x="15" y="290">...,,:;i1L@                @Gf1i;:,,..</tspan>
+<tspan x="15" y="310">  .....,;1L@@            @@0Cfi;:,....</tspan>
+<tspan x="15" y="330">    ...,,,,;@@@@      @@@@1;:::::,,..</tspan>
+<tspan x="15" y="350">       .  .,:;1@@@@@@@@1:,,,..........</tspan>
+<tspan x="15" y="370">  .  .    ...,ittfG0ti;:,.  ..</tspan>
+<tspan x="15" y="390">    .. .    .,:;;i1t;:,,..     .</tspan>
+<tspan x="15" y="410">            .,,,,:;;:,....</tspan>
+<tspan x="15" y="430">            .....,,:,..</tspan>
+<tspan x="15" y="450">            .......,..              .</tspan>
+<tspan x="15" y="470">                 ....         .</tspan>
+<tspan x="15" y="490">   .</tspan>
+</text>
+<text class="text f f1" style="animation-delay: 0.15s">
+<tspan x="15" y="30">                      +</tspan>
+<tspan x="15" y="50">                         .+</tspan>
+<tspan x="15" y="70">   .+</tspan>
+<tspan x="15" y="90">           .                        .</tspan>
+<tspan x="15" y="110">                    .+</tspan>
+<tspan x="15" y="130">                       .........</tspan>
+<tspan x="15" y="150">         .. ..,,.,,,,,::,,,::,. .</tspan>
+<tspan x="15" y="170">         .,,::i@@@@@@@@ttff1:,..</tspan>
+<tspan x="15" y="190">        ..,;@@@@      @@@@@fi:,.</tspan>
+<tspan x="15" y="210">       .,:1@@            @@G1:.</tspan>
+<tspan x="15" y="230">      ..:i@                @1:,..</tspan>
+<tspan x="15" y="250">     ..,iL@                @Li:,..</tspan>
+<tspan x="15" y="270">    ..,:1C@                @@C1;:,...</tspan>
+<tspan x="15" y="290">  ...,,:;t@                @@Cf1i;:,,.</tspan>
+<tspan x="15" y="310">      ..:it@@            @@@8Cti;:,,..</tspan>
+<tspan x="15" y="330">      ....,;@@@@      @@@@1;;;ii;:,,..</tspan>
+<tspan x="15" y="350">          .,:;1@@@@@@@@i:::,,....,,,..</tspan>
+<tspan x="15" y="370">  + ..     ..,;11tLLi;::.. ....</tspan>
+<tspan x="15" y="390">    .. .    .,:::;ii:,...</tspan>
+<tspan x="15" y="410">            ..,,,,::,....</tspan>
+<tspan x="15" y="430">            ......,,..</tspan>
+<tspan x="15" y="450">                .....               .</tspan>
+<tspan x="15" y="470">           .      .           .</tspan>
+</text>
+<text class="text f f2" style="animation-delay: 0.30s">
+<tspan x="15" y="30">                      +</tspan>
+<tspan x="15" y="50">                         +           .</tspan>
+<tspan x="15" y="70">   .+</tspan>
+<tspan x="15" y="90">           .                        +</tspan>
+<tspan x="15" y="110">                     .  .........</tspan>
+<tspan x="15" y="130">             ..       ..,,..,,,..</tspan>
+<tspan x="15" y="150">        ......,,.,,,,,:;:::;;:,..</tspan>
+<tspan x="15" y="170">         .,:;;i@@@@@@@@fttft;,,...</tspan>
+<tspan x="15" y="190">       ...:i@@@@      @@@@0f1;:,..</tspan>
+<tspan x="15" y="210">       .,:1@@            @@@01:..</tspan>
+<tspan x="15" y="230">      ..:i@                @Ci:...</tspan>
+<tspan x="15" y="250">      .,;f@                @C1:,..</tspan>
+<tspan x="15" y="270">     ..,iL@                @@Li;,,..</tspan>
+<tspan x="15" y="290">    ...,:1@                @@Cf1i;:,,.</tspan>
+<tspan x="15" y="310">      ..,;t@@            @@@@Cti::,,..</tspan>
+<tspan x="15" y="330">       ...,;@@@@      @@@@tiiiii;:,,..</tspan>
+<tspan x="15" y="350">       .  .,,:1@@@@@@@@i::::,..,,,,,..</tspan>
+<tspan x="15" y="370">  + .       .,:;;it1:::,.......   ....</tspan>
+<tspan x="15" y="390">    .. .     .,,,,::,....      .</tspan>
+<tspan x="15" y="410">             .....,,.</tspan>
+<tspan x="15" y="430">                 ...</tspan>
+<tspan x="15" y="450">                  .                 .</tspan>
+<tspan x="15" y="470">           .      .           .</tspan>
+<tspan x="15" y="490">   .</tspan>
+</text>
+<text class="text f f3" style="animation-delay: 0.45s">
+<tspan x="15" y="30">                      +</tspan>
+<tspan x="15" y="50">                         .+          .</tspan>
+<tspan x="15" y="70">    .</tspan>
+<tspan x="15" y="90">           .              .     ..  .</tspan>
+<tspan x="15" y="110">             .      .+  ...........</tspan>
+<tspan x="15" y="130">       .........   .  .,,,,,,,,,..</tspan>
+<tspan x="15" y="150">        .,,,,,::,,,,,,:;;:;;i;:,..</tspan>
+<tspan x="15" y="170">        ..:iii1@@@@@@@@CffCL1:,....</tspan>
+<tspan x="15" y="190">       ..,:1@@@@      @@@@8fi;:,,.</tspan>
+<tspan x="15" y="210">       .,:t@@            @@8L1:,.</tspan>
+<tspan x="15" y="230">       .:i@                @@Li:,..</tspan>
+<tspan x="15" y="250">      .,;t@                @@Ci:,..</tspan>
+<tspan x="15" y="270">     ..,iL@                @8fi:,..</tspan>
+<tspan x="15" y="290">     ..,:1@                @0Lti;:,,..</tspan>
+<tspan x="15" y="310">      ..:;t@@            @@@Gfi;:,,...</tspan>
+<tspan x="15" y="330">      ....,;@@@@      @@@@1i;ii;:,,..</tspan>
+<tspan x="15" y="350">       .  ..,:i@@@@@@@@;:::,,...,,,...</tspan>
+<tspan x="15" y="370">  +          .,,,:i;:,,,. ....     ..</tspan>
+<tspan x="15" y="390">    .        .....,,....       .</tspan>
+<tspan x="15" y="410">                 ...</tspan>
+<tspan x="15" y="470">           .</tspan>
+<tspan x="15" y="490">   .</tspan>
+</text>
+<text class="text f f4" style="animation-delay: 0.60s">
+<tspan x="15" y="30">                      +</tspan>
+<tspan x="15" y="50">                         ++          .</tspan>
+<tspan x="15" y="70">   ..</tspan>
+<tspan x="15" y="90">           ...            ..     .  .</tspan>
+<tspan x="15" y="110">      .........     .+  ...........</tspan>
+<tspan x="15" y="130">      ..,,,.,,,,. ... ..,,,,,,,,,..</tspan>
+<tspan x="15" y="150">       .,:;;::ii:,::,,:;;;:;i;:,...</tspan>
+<tspan x="15" y="170">       ..,;tffL@@@@@@@@CffLL1;,,....</tspan>
+<tspan x="15" y="190">       .,,;t@@@@      @@@@@fi;::,..</tspan>
+<tspan x="15" y="210">       .,:t@@            @@0fi:,.</tspan>
+<tspan x="15" y="230">      ..:i@                @fi:,..</tspan>
+<tspan x="15" y="250">      .,;t@                @@0t;,..</tspan>
+<tspan x="15" y="270">     .,:iC@                @@0t;,..</tspan>
+<tspan x="15" y="290">    ...,;t@                @Gf1;:,,..</tspan>
+<tspan x="15" y="310">     ..,:it@@            @@0fi:,,....</tspan>
+<tspan x="15" y="330">     .....,;@@@@      @@@@i;:::,,..</tspan>
+<tspan x="15" y="350">       .  ..,:;@@@@@@@@;::,,........</tspan>
+<tspan x="15" y="370">  + ..       ..,,:;:,,,..  ..</tspan>
+<tspan x="15" y="390">    .            .... ..</tspan>
+<tspan x="15" y="410">                  .</tspan>
+<tspan x="15" y="450">                                    .</tspan>
+<tspan x="15" y="470">           .      .</tspan>
+</text>
+<text class="text f f5" style="animation-delay: 0.75s">
+<tspan x="15" y="30">                      +</tspan>
+<tspan x="15" y="50">                         ++          .</tspan>
+<tspan x="15" y="70">   .+       .</tspan>
+<tspan x="15" y="90">     ..........                     .</tspan>
+<tspan x="15" y="110">     .......,,,.   ..+  ...........</tspan>
+<tspan x="15" y="130">      ..,::,,:;:,.......,,...,,,..</tspan>
+<tspan x="15" y="150">       .,:iiii1ti::;:,:;;:::;;:,..</tspan>
+<tspan x="15" y="170">      ...,;fCCG@@@@@@@@Lt1tt1:,....</tspan>
+<tspan x="15" y="190">       .,:;t@@@@      @@@@8fi::,,..</tspan>
+<tspan x="15" y="210">       .,;t@@            @@Gfi:,.</tspan>
+<tspan x="15" y="230">      .,:i@                @1:,..</tspan>
+<tspan x="15" y="250">      .,;f@                @G1;,..</tspan>
+<tspan x="15" y="270">   ..,:;t0@                @@Li:..</tspan>
+<tspan x="15" y="290"> ....,,:if@                @@Gti:,..</tspan>
+<tspan x="15" y="310">    ..,:;1t@@            @@Gti:,...</tspan>
+<tspan x="15" y="330">   .......,;@@@@      @@@@;:,,,..</tspan>
+<tspan x="15" y="350">       .  ..,:;@@@@@@@@;:,,.</tspan>
+<tspan x="15" y="370">  + ..       ...,:;:,,,..</tspan>
+<tspan x="15" y="390">    .  .         .......       .</tspan>
+<tspan x="15" y="410">                  .</tspan>
+<tspan x="15" y="470">                  .</tspan>
+<tspan x="15" y="490">   .</tspan>
+</text>
+<text class="text f f6" style="animation-delay: 0.90s">
+<tspan x="15" y="50">                         .</tspan>
+<tspan x="15" y="70">   .+      ...</tspan>
+<tspan x="15" y="90">      ..........</tspan>
+<tspan x="15" y="110">      ..,,..,,,,. ....   ...</tspan>
+<tspan x="15" y="130">      ..,:::::;;,..,....,,.......</tspan>
+<tspan x="15" y="150">       .,:i1ii1f1;;;:,,::,,,,,,..</tspan>
+<tspan x="15" y="170">      ...,;fGGG@@@@@@@@L1iii;,..</tspan>
+<tspan x="15" y="190">      ..,:;t@@@@      @@@@C1:,....</tspan>
+<tspan x="15" y="210">       .,;t@@            @@f1;,.</tspan>
+<tspan x="15" y="230">    ...,;1@                @1:,.</tspan>
+<tspan x="15" y="250">    ..,:iL@                @Li:,..</tspan>
+<tspan x="15" y="270">...,::itC@@                @Li,..</tspan>
+<tspan x="15" y="290">...,,::i1C@                @0t;:,..</tspan>
+<tspan x="15" y="310">  ...,:;i1f@@            @@@C1:,..</tspan>
+<tspan x="15" y="330"> .........,;@@@@      @@@@1i;:,..</tspan>
+<tspan x="15" y="350">       .  ..,:;@@@@@@@@;:,...</tspan>
+<tspan x="15" y="370">  . ..       ...,:;:::,.</tspan>
+<tspan x="15" y="390">    .  .        ..,....        .</tspan>
+<tspan x="15" y="410">                 ..</tspan>
+<tspan x="15" y="450">                                    .</tspan>
+<tspan x="15" y="470">                  .           .</tspan>
+<tspan x="15" y="490">   .</tspan>
+</text>
+<text class="text f f7" style="animation-delay: 1.05s">
+<tspan x="15" y="30">                      +</tspan>
+<tspan x="15" y="50">                         ++          .</tspan>
+<tspan x="15" y="70">   .+        .</tspan>
+<tspan x="15" y="90">      ...  .....                    .</tspan>
+<tspan x="15" y="110">      .......,,,.  ..+   ..</tspan>
+<tspan x="15" y="130">       .,,:,,,::,..,,......</tspan>
+<tspan x="15" y="150">       ..:;i;;it1;:;;,,::,..... .</tspan>
+<tspan x="15" y="170">     ....,:tCCC@@@@@@@@fi;::,..</tspan>
+<tspan x="15" y="190">      .,:;it@@@@      @@@@f;,..</tspan>
+<tspan x="15" y="210">      ..,;f@@            @@1;,..</tspan>
+<tspan x="15" y="230">  ...,,:if@                @i:..</tspan>
+<tspan x="15" y="250">  ...,:;1G@                @Li:..</tspan>
+<tspan x="15" y="270">.,,:;itL8@@                @f;,..</tspan>
+<tspan x="15" y="290">.,,,::;if0@                @fi:,...</tspan>
+<tspan x="15" y="310">....,:;i1tf@@            @@Ci,...</tspan>
+<tspan x="15" y="330">.........,:;@@@@      @@@@Gt;,..</tspan>
+<tspan x="15" y="350">       . ...,:i@@@@@@@@i;;:,..</tspan>
+<tspan x="15" y="370">  +  .       .,,:i1;::,....</tspan>
+<tspan x="15" y="390">     . .       ..::,...</tspan>
+<tspan x="15" y="410">                ....</tspan>
+<tspan x="15" y="430">                 ..</tspan>
+<tspan x="15" y="450">                                    .</tspan>
+<tspan x="15" y="470">           .      .           .</tspan>
+<tspan x="15" y="490">   .</tspan>
+</text>
+<text class="text f f8" style="animation-delay: 1.20s">
+<tspan x="15" y="30">                      +</tspan>
+<tspan x="15" y="50">                         +.          .</tspan>
+<tspan x="15" y="70">    +</tspan>
+<tspan x="15" y="90">           .                        +</tspan>
+<tspan x="15" y="110">       .........    ..    .</tspan>
+<tspan x="15" y="130">       ..,,,..,,...... ....</tspan>
+<tspan x="15" y="150">       ..,:;:::;;::::,,::,.....</tspan>
+<tspan x="15" y="170">     ....,:ifff@@@@@@@@fi:,,,.</tspan>
+<tspan x="15" y="190">      .,:;it@@@@      @@@@1:..</tspan>
+<tspan x="15" y="210">  ......,;f@@            @@1:,.</tspan>
+<tspan x="15" y="230">  ..,,:;1L@                @i,..</tspan>
+<tspan x="15" y="250"> ...,,:it0@                @f;,..</tspan>
+<tspan x="15" y="270">,,::;1fC@@@                @f;,.</tspan>
+<tspan x="15" y="290">..,,::;1f0@                @L1;,,..</tspan>
+<tspan x="15" y="310">...,,:;i1tf@@            @@t;,.....</tspan>
+<tspan x="15" y="330">.........,:i@@@@      @@@@i:,..</tspan>
+<tspan x="15" y="350">       .....,;t@@@@@@@@GL1:.</tspan>
+<tspan x="15" y="370">            .,::;tt;;;::,,..</tspan>
+<tspan x="15" y="390">       .    ....:;:,....       .</tspan>
+<tspan x="15" y="410">               .,,,....</tspan>
+<tspan x="15" y="430">               ....</tspan>
+<tspan x="15" y="450">                ..</tspan>
+<tspan x="15" y="490">   .</tspan>
+</text>
+<text class="text f f9" style="animation-delay: 1.35s">
+<tspan x="15" y="30">                      .</tspan>
+<tspan x="15" y="50">                         .+          .</tspan>
+<tspan x="15" y="70">   .+</tspan>
+<tspan x="15" y="90">           .</tspan>
+<tspan x="15" y="110">        ..           +</tspan>
+<tspan x="15" y="130">        .........   .   ...</tspan>
+<tspan x="15" y="150">        ..,::,,::,,,,,,,:,....  .</tspan>
+<tspan x="15" y="170">     ...,,,;1t1@@@@@@@@ti:,,,.</tspan>
+<tspan x="15" y="190">      .,:;i1@@@@      @@@@1:.</tspan>
+<tspan x="15" y="210">  .....,:;f@@            @@i:..</tspan>
+<tspan x="15" y="230">  ...,:;1L@                @i,.</tspan>
+<tspan x="15" y="250"> ...,,:;tG@                @t;,.</tspan>
+<tspan x="15" y="270">.,,:;i1L0@@                @f;,.</tspan>
+<tspan x="15" y="290">...,,:;if0@                @Ct;:,..</tspan>
+<tspan x="15" y="310"> ..,,:;i1tf@@            @@fi:,,.....</tspan>
+<tspan x="15" y="330">........,,;1@@@@      @@@@;::,..</tspan>
+<tspan x="15" y="350">       ..,,,:iL@@@@@@@@f;,..</tspan>
+<tspan x="15" y="370">  + ..     .,;;;1Lf1tti:..</tspan>
+<tspan x="15" y="390">    .  .   .,,,,;i;:,:,.       .</tspan>
+<tspan x="15" y="410">           ....,::,....</tspan>
+<tspan x="15" y="430">              ..,,..</tspan>
+<tspan x="15" y="450">               ....</tspan>
+<tspan x="15" y="470">           .      .           .</tspan>
+<tspan x="15" y="490">   .</tspan>
+</text>
+<text class="text f f10" style="animation-delay: 1.50s">
+<tspan x="15" y="30">                      +</tspan>
+<tspan x="15" y="50">                         +           .</tspan>
+<tspan x="15" y="70">    +</tspan>
+<tspan x="15" y="90">           .                        .</tspan>
+<tspan x="15" y="110">                    .+</tspan>
+<tspan x="15" y="130">        ....             ..</tspan>
+<tspan x="15" y="150">        ..,,,..,,,,,,,..,,..... .</tspan>
+<tspan x="15" y="170">     ...,,,;11i@@@@@@@@ti:,,,.</tspan>
+<tspan x="15" y="190">      ..,;i1@@@@      @@@@t;,.</tspan>
+<tspan x="15" y="210">    ....,;t@@            @@i:..</tspan>
+<tspan x="15" y="230">    ..,:if@                @i,..</tspan>
+<tspan x="15" y="250">   ...,:iL@                @t;,.</tspan>
+<tspan x="15" y="270">...,::i1L@@                @f;,.</tspan>
+<tspan x="15" y="290"> ....,:it0@                @Gti:,.</tspan>
+<tspan x="15" y="310"> ..,,:;i1tf@@            @@L1;:,,,...</tspan>
+<tspan x="15" y="330">........,:it@@@@      @@@@i;;:,....</tspan>
+<tspan x="15" y="350">      ..,,,,;tC@@@@@@@@;;:,.......</tspan>
+<tspan x="15" y="370">  . ........:;;if00Lt1:....</tspan>
+<tspan x="15" y="390">     . .  .,,,,:i1i:::,.       .</tspan>
+<tspan x="15" y="410">          .....,::,,...</tspan>
+<tspan x="15" y="430">          .. ...,,..</tspan>
+<tspan x="15" y="450">               ....                 .</tspan>
+<tspan x="15" y="470">                  .           .</tspan>
+<tspan x="15" y="490">   .</tspan>
+</text>
+<text class="text f f11" style="animation-delay: 1.65s">
+<tspan x="15" y="50">                         .+          .</tspan>
+<tspan x="15" y="70">   ..</tspan>
+<tspan x="15" y="90">           .                        +</tspan>
+<tspan x="15" y="110">                    .+</tspan>
+<tspan x="15" y="130">         ...             ...</tspan>
+<tspan x="15" y="150">         .,,,...,,,,,...,,......</tspan>
+<tspan x="15" y="170">      ....,:i1i@@@@@@@@1i;:,,,.</tspan>
+<tspan x="15" y="190">       .,:i1@@@@      @@@@fi,.</tspan>
+<tspan x="15" y="210">       .,:1@@            @@1:,.</tspan>
+<tspan x="15" y="230">      .,;1@                @i:.</tspan>
+<tspan x="15" y="250">     ..,;f@                @t;,.</tspan>
+<tspan x="15" y="270"> ...,,:it0@                @f;,..</tspan>
+<tspan x="15" y="290">   ..,:;tG@                @0fi:,.</tspan>
+<tspan x="15" y="310"> ...,:;ii1L@@            @@Gti;::,,..</tspan>
+<tspan x="15" y="330">.......,,;1f@@@@      @@@@111;:,.....</tspan>
+<tspan x="15" y="350">     ..,,,,,;f8@@@@@@@@ii;,,,,,,...</tspan>
+<tspan x="15" y="370">  + .......,:i1tC0f11i:,.,..   ....</tspan>
+<tspan x="15" y="390">    .  .  .,,,,:ii;:::,.   .   .</tspan>
+<tspan x="15" y="410">          .....,::,.....</tspan>
+<tspan x="15" y="430">              ..,......</tspan>
+<tspan x="15" y="450">               ...                  .</tspan>
+<tspan x="15" y="470">           .      .</tspan>
+<tspan x="15" y="490">   .</tspan>
+</text>
+<text class="text f f12" style="animation-delay: 1.80s">
+<tspan x="15" y="50">                          .          .</tspan>
+<tspan x="15" y="70">    .</tspan>
+<tspan x="15" y="90">           .                        +</tspan>
+<tspan x="15" y="110">                    .+</tspan>
+<tspan x="15" y="130">         ....             ..</tspan>
+<tspan x="15" y="150">         ..,,,.,,,,,,...,,,......</tspan>
+<tspan x="15" y="170">       ...,:i11@@@@@@@@11;:::,,.</tspan>
+<tspan x="15" y="190">        .,;1@@@@      @@@@f1;,.</tspan>
+<tspan x="15" y="210">       ..:i@@            @@t;,..</tspan>
+<tspan x="15" y="230">       .:i@                @1:..</tspan>
+<tspan x="15" y="250">      .,;t@                @f;,..</tspan>
+<tspan x="15" y="270">   ...,;1C@                @Li:,..</tspan>
+<tspan x="15" y="290">    ..,;tG@                @8fi:,..</tspan>
+<tspan x="15" y="310"> ...,:;;i1f@@            @@Gti;;:,,...</tspan>
+<tspan x="15" y="330">........,;1f@@@@      @@@@ft1;:,......</tspan>
+<tspan x="15" y="350">      ..,,,;t0@@@@@@@@@t1i:,,::,,..</tspan>
+<tspan x="15" y="370">  + ...  ..,;;;;1f1i11;,,,,........</tspan>
+<tspan x="15" y="390">     . .  .....,;;:,:::......  .</tspan>
+<tspan x="15" y="410">           .  ..,,,.,,,.</tspan>
+<tspan x="15" y="430">               .........</tspan>
+<tspan x="15" y="450">               ...    .</tspan>
+<tspan x="15" y="470">           .      .</tspan>
+<tspan x="15" y="490">   .</tspan>
+</text>
+<text class="text f f13" style="animation-delay: 1.95s">
+<tspan x="15" y="30">                      +</tspan>
+<tspan x="15" y="50">                         ++          .</tspan>
+<tspan x="15" y="70">   .+</tspan>
+<tspan x="15" y="90">           .                        .</tspan>
+<tspan x="15" y="110">                     .</tspan>
+<tspan x="15" y="130">         ....  ..         ...</tspan>
+<tspan x="15" y="150">          .,:,,,,,,,,,..,,,.......</tspan>
+<tspan x="15" y="170">        ...,;tt@@@@@@@@11;::::,..</tspan>
+<tspan x="15" y="190">        .,:i@@@@      @@@@Lti:..</tspan>
+<tspan x="15" y="210">        .:i@@            @@fi:,,..</tspan>
+<tspan x="15" y="230">       .,i@                @f;,..</tspan>
+<tspan x="15" y="250">      .,;t@                @Li:,...</tspan>
+<tspan x="15" y="270">    ..,:iL@                @G1;:,...</tspan>
+<tspan x="15" y="290">    ..,;tG@                @@Li:,...</tspan>
+<tspan x="15" y="310">  ..,,::;1G@@            @@Ctii;::,...</tspan>
+<tspan x="15" y="330">  ......:if8@@@@      @@@@tt1;,,......</tspan>
+<tspan x="15" y="350">      ..,,:;i11@@@@@@@@tt;:,,,,,..</tspan>
+<tspan x="15" y="370">  +  .    ...,,:it11tt;:::,........</tspan>
+<tspan x="15" y="390">    .  .      .,::::;;:......  .</tspan>
+<tspan x="15" y="410">               .,,..,,,.   .</tspan>
+<tspan x="15" y="430">               .........</tspan>
+<tspan x="15" y="450">                     ..</tspan>
+<tspan x="15" y="470">           .      .           .</tspan>
+<tspan x="15" y="490">   .</tspan>
+</text>
+<text class="text f f14" style="animation-delay: 2.10s">
+<tspan x="15" y="30">                      +</tspan>
+<tspan x="15" y="50">                          +          .</tspan>
+<tspan x="15" y="70">   .+</tspan>
+<tspan x="15" y="90">           .                        .</tspan>
+<tspan x="15" y="110">          .         ..      .</tspan>
+<tspan x="15" y="130">          ........   .   .....</tspan>
+<tspan x="15" y="150">          .,::,,::,,,,,.,:,,......</tspan>
+<tspan x="15" y="170">         ..,;tt@@@@@@@@1ti;::::,.</tspan>
+<tspan x="15" y="190">         .:i@@@@      @@@@Lfi:,..</tspan>
+<tspan x="15" y="210">        .:i@@            @@fi::,,...</tspan>
+<tspan x="15" y="230">       .,i@                @L1:,..</tspan>
+<tspan x="15" y="250">      .,;t@                @C1;:,....</tspan>
+<tspan x="15" y="270">    ..,:iC@                @8f1;:,,...</tspan>
+<tspan x="15" y="290">    ..:if@@                @@L1;:,...</tspan>
+<tspan x="15" y="310">  ..,,:;1C@@@            @@Ltii;;:,,..</tspan>
+<tspan x="15" y="330">     ..,:;i1@@@@      @@@@t1;:,.......</tspan>
+<tspan x="15" y="350">       .....,:;@@@@@@@@ti:,.,,,..</tspan>
+<tspan x="15" y="370">  + .       ...,i1i1t1:,,,..   ..</tspan>
+<tspan x="15" y="390">    .. .       .::,:;;,....    .</tspan>
+<tspan x="15" y="410">               .,...,,,.</tspan>
+<tspan x="15" y="430">               .........</tspan>
+<tspan x="15" y="450">                     ..</tspan>
+<tspan x="15" y="470">           .                  .</tspan>
+<tspan x="15" y="490">   .</tspan>
+</text>
+<text class="text f f15" style="animation-delay: 2.25s">
+<tspan x="15" y="30">                      .</tspan>
+<tspan x="15" y="50">                         ++          .</tspan>
+<tspan x="15" y="70">   .+</tspan>
+<tspan x="15" y="90">           .                        +</tspan>
+<tspan x="15" y="110">          ..   ..   .+.    ...</tspan>
+<tspan x="15" y="130">          .,,...,.........,,...</tspan>
+<tspan x="15" y="150">          .,::::;;:,:::,:;:,,......</tspan>
+<tspan x="15" y="170">        ...,;tf@@@@@@@@tLt;:::,,.</tspan>
+<tspan x="15" y="190">         .:i@@@@      @@@@Lf1:,..</tspan>
+<tspan x="15" y="210">       ..:i@@            @@fi:,,....</tspan>
+<tspan x="15" y="230">       .:i@                @L1;,..</tspan>
+<tspan x="15" y="250">     .,:iL@                @G1;:,,...</tspan>
+<tspan x="15" y="270">   ..,:iC@@                @@Cti;:,,..</tspan>
+<tspan x="15" y="290">   ..,;t0@@                @@L1;:,....</tspan>
+<tspan x="15" y="310">  ...,,:;if@@            @@f11ii;:,,..</tspan>
+<tspan x="15" y="330">        ..,;@@@@      @@@@ii:,,.......</tspan>
+<tspan x="15" y="350">       .   .,:;@@@@@@@@i;,......</tspan>
+<tspan x="15" y="370">  .  .       ..,;i;i1;,,..</tspan>
+<tspan x="15" y="390">    .. .       .,,,,::.        .</tspan>
+<tspan x="15" y="410">               .....,,.</tspan>
+<tspan x="15" y="430">               ..   ...</tspan>
+<tspan x="15" y="470">                              .</tspan>
+<tspan x="15" y="490">   .</tspan>
+</text>
+<text class="text f f16" style="animation-delay: 2.40s">
+<tspan x="15" y="30">                      .</tspan>
+<tspan x="15" y="50">                         .+          .</tspan>
+<tspan x="15" y="70">   .+</tspan>
+<tspan x="15" y="90">           .          ..    ...     +</tspan>
+<tspan x="15" y="110">         ....  ...  ...........</tspan>
+<tspan x="15" y="130">          .,,...,,...,,,.,::,...</tspan>
+<tspan x="15" y="150">        ...,:;::;i::;i;:;ii:,.....</tspan>
+<tspan x="15" y="170">       ..,,:;tL@@@@@@@@LGLi;::,,.</tspan>
+<tspan x="15" y="190">        .,;1@@@@      @@@@Lti:,.</tspan>
+<tspan x="15" y="210">      ..,:1@@            @@f;,,...</tspan>
+<tspan x="15" y="230">      .,;t@                @fi:,..</tspan>
+<tspan x="15" y="250">  ...,;tG@@                @Li:,....</tspan>
+<tspan x="15" y="270">   ..,;tG@@                @@Cti;:,,..</tspan>
+<tspan x="15" y="290">   ..,:;1C@                @@L1;:,....</tspan>
+<tspan x="15" y="310">   .....,:1@@            @@f11ii;:,...</tspan>
+<tspan x="15" y="330">        ..,;@@@@      @@@@i;:,........</tspan>
+<tspan x="15" y="350">       .   .,:;@@@@@@@@;:,.....</tspan>
+<tspan x="15" y="370">  + .        ..,;;;;i:...</tspan>
+<tspan x="15" y="390">    .. .       .,,.,,.         .</tspan>
+<tspan x="15" y="410">               .......</tspan>
+<tspan x="15" y="450">                                    .</tspan>
+<tspan x="15" y="470">           .      .           .</tspan>
+<tspan x="15" y="490">   .</tspan>
+</text>
+<text class="text f f17" style="animation-delay: 2.55s">
+<tspan x="15" y="30">                      +</tspan>
+<tspan x="15" y="50">                         +           .</tspan>
+<tspan x="15" y="70">   .+</tspan>
+<tspan x="15" y="90">         ...          ...   ....    .</tspan>
+<tspan x="15" y="110">         ....  ...  .......,,,..</tspan>
+<tspan x="15" y="130">        ...,,,..,,...,:,,,:::,..</tspan>
+<tspan x="15" y="150">     .....,,;i::;;;:;ii;;11;:,....</tspan>
+<tspan x="15" y="170">       .,::;ifC@@@@@@@@C0Ct;::,,.</tspan>
+<tspan x="15" y="190">      ..,:1L@@@@      @@@@Lti:..</tspan>
+<tspan x="15" y="210">    ..,:;1f@@            @@f;,..</tspan>
+<tspan x="15" y="230">    ..:iL@@                @t;,.</tspan>
+<tspan x="15" y="250">  ...,;1C@@                @f;,..</tspan>
+<tspan x="15" y="270">    ..,:1C@                @0fi;:,...</tspan>
+<tspan x="15" y="290">    ..,;1L@                @0t;:,...</tspan>
+<tspan x="15" y="310">   .....,:1@@            @@f11i;:,,..</tspan>
+<tspan x="15" y="330">        ..,;@@@@      @@@@i:,.........</tspan>
+<tspan x="15" y="350">       .   .,:;@@@@@@@@;:,....</tspan>
+<tspan x="15" y="370">  + ..      ...,;;:::,...</tspan>
+<tspan x="15" y="390">    .. .      ..,.....</tspan>
+<tspan x="15" y="410">               .. + .</tspan>
+<tspan x="15" y="450">                                    .</tspan>
+<tspan x="15" y="470">           .                  .</tspan>
+</text>
+<text class="text f f18" style="animation-delay: 2.70s">
+<tspan x="15" y="30">                      .</tspan>
+<tspan x="15" y="50">                         ++          .</tspan>
+<tspan x="15" y="70">   .+</tspan>
+<tspan x="15" y="90">         ...           .    ....    .</tspan>
+<tspan x="15" y="110">        ...,..  ..  ........,,..</tspan>
+<tspan x="15" y="130">    ......,::,...,...,,,,,:::,..</tspan>
+<tspan x="15" y="150">    ..,,:,,:ii;::;:,:;i;;i1;:,....</tspan>
+<tspan x="15" y="170">     ..,;i11tC0@@@@@@@@LGGt;:,,..</tspan>
+<tspan x="15" y="190">   ...,,;1C@@@@@      @@@@f1i:.</tspan>
+<tspan x="15" y="210">    ..:;t0@@@            @@t:,.</tspan>
+<tspan x="15" y="230">     ..:1G@                @1:,.</tspan>
+<tspan x="15" y="250">  ...,:;tG@                @t;,.</tspan>
+<tspan x="15" y="270">    ..,:iC@                @C1;,...</tspan>
+<tspan x="15" y="290">   ..,:;1C@                @Li:,..</tspan>
+<tspan x="15" y="310">  ......,;t@@            @@t1i;:,..</tspan>
+<tspan x="15" y="330">       ..,:;@@@@      @@@@i:,........</tspan>
+<tspan x="15" y="350">          ..,:;@@@@@@@@;:,....</tspan>
+<tspan x="15" y="370">  + ..     ....:;::::,...</tspan>
+<tspan x="15" y="390">    .  .      .......          .</tspan>
+<tspan x="15" y="410">               .  +</tspan>
+<tspan x="15" y="450">                                    .</tspan>
+<tspan x="15" y="470">           .      .           .</tspan>
+</text>
+<text class="text f f19" style="animation-delay: 2.85s">
+<tspan x="15" y="50">                         ++          .</tspan>
+<tspan x="15" y="70">   ..</tspan>
+<tspan x="15" y="90">        ....                        .</tspan>
+<tspan x="15" y="110">   .......,,,.      .  .   .....</tspan>
+<tspan x="15" y="130">   ...,,,,,:::.....  .....,,,,.</tspan>
+<tspan x="15" y="150">    ..,:;;;;11i::::,,:::,:;;,....</tspan>
+<tspan x="15" y="170">     ..:itLLC0@@@@@@@@@tfL1;,,,..</tspan>
+<tspan x="15" y="190">   ....,;t8@@@@@      @@@@f1;:.</tspan>
+<tspan x="15" y="210">     .,:it0@@            @@t:,.</tspan>
+<tspan x="15" y="230">     ..,;t@                @i:..</tspan>
+<tspan x="15" y="250"> ....,:;tG@                @t:..</tspan>
+<tspan x="15" y="270">   ..,,;1G@                @Li,..</tspan>
+<tspan x="15" y="290"> ...,:;1f0@                @t;,.</tspan>
+<tspan x="15" y="310">....,,,,:iL@@            @@ti;:,..</tspan>
+<tspan x="15" y="330">     ..,:::;@@@@      @@@@i:,......</tspan>
+<tspan x="15" y="350">    .......,:;i@@@@@@@@;:,....</tspan>
+<tspan x="15" y="370">  +  .    ....,::::::,...</tspan>
+<tspan x="15" y="390">    .. .      .......          .</tspan>
+<tspan x="15" y="410">               .  +</tspan>
+<tspan x="15" y="450">                                    .</tspan>
+<tspan x="15" y="470">                  .           .</tspan>
+<tspan x="15" y="490">   .</tspan>
+</text>
+<text class="text f f20" style="animation-delay: 3.00s">
+<tspan x="15" y="30">                      .</tspan>
+<tspan x="15" y="50">                         +.          .</tspan>
+<tspan x="15" y="70">   .+</tspan>
+<tspan x="15" y="90">        .....                       .</tspan>
+<tspan x="15" y="110">    ......,,,.      .+</tspan>
+<tspan x="15" y="130">    ..,,,,,:;:,....   ..  .....</tspan>
+<tspan x="15" y="150">     .,:;;;itft;:::,,,,,.,:,,.</tspan>
+<tspan x="15" y="170">      .,:1fL0@@@@@@@@@@i11i:,....</tspan>
+<tspan x="15" y="190">    ....,;f@@@@@      @@@@1;:,.</tspan>
+<tspan x="15" y="210">     ..,;if@@            @@t:,.</tspan>
+<tspan x="15" y="230">     ..,:1@                @i:..</tspan>
+<tspan x="15" y="250"> ...,,:itG@                @t:.</tspan>
+<tspan x="15" y="270">  ...,:it0@                @f;,.</tspan>
+<tspan x="15" y="290">..,,:i1fG@@                @1:,.</tspan>
+<tspan x="15" y="310">.,,,:::;if0@@            @@ti:,..</tspan>
+<tspan x="15" y="330">.....,,:;;;i@@@@      @@@@i:,....</tspan>
+<tspan x="15" y="350">  .........,;;i@@@@@@@@i:,...</tspan>
+<tspan x="15" y="370">  .       ....,:;::;:,...</tspan>
+<tspan x="15" y="390">    .. .      .,...,,.</tspan>
+<tspan x="15" y="410">              ..   ..</tspan>
+<tspan x="15" y="470">           .      .           .</tspan>
+</text>
+<text class="text f f21" style="animation-delay: 3.15s">
+<tspan x="15" y="30">                      +</tspan>
+<tspan x="15" y="50">                          .          .</tspan>
+<tspan x="15" y="70">   ..</tspan>
+<tspan x="15" y="90">         ....                       .</tspan>
+<tspan x="15" y="110">      .....,,..     .+</tspan>
+<tspan x="15" y="130">     .....,,::,,,..</tspan>
+<tspan x="15" y="150">      .,,:::;1t11i;,,,,......</tspan>
+<tspan x="15" y="170">       .,;i1tC@@@@@@@@@;;;:,...</tspan>
+<tspan x="15" y="190">      ...,iC@@@@      @@@@i::,.</tspan>
+<tspan x="15" y="210">      .,:;t@@            @@t:,.</tspan>
+<tspan x="15" y="230">      .,:1@                @i:..</tspan>
+<tspan x="15" y="250"> ...,,:it0@                @t:..</tspan>
+<tspan x="15" y="270"> ...,:;1L@@                @f;,..</tspan>
+<tspan x="15" y="290">.,::i1fC8@@                @1:,.</tspan>
+<tspan x="15" y="310">,,,::;;itC@@@            @@ti:,.</tspan>
+<tspan x="15" y="330">....,,:;ii;i@@@@      @@@@i:.....</tspan>
+<tspan x="15" y="350"> ...,,,...,:;;i@@@@@@@@1:,...</tspan>
+<tspan x="15" y="370">  ...    .....,;;;iti:,,,.</tspan>
+<tspan x="15" y="390">    ..       .,,,,,::....      .</tspan>
+<tspan x="15" y="410">             ......,,.</tspan>
+<tspan x="15" y="430">                  ...</tspan>
+<tspan x="15" y="450">                                    .</tspan>
+<tspan x="15" y="470">           .      .</tspan>
+</text>
+<text class="text f f22" style="animation-delay: 3.30s">
+<tspan x="15" y="30">                      .</tspan>
+<tspan x="15" y="50">                         .+          .</tspan>
+<tspan x="15" y="70">   .+</tspan>
+<tspan x="15" y="90">                                    .</tspan>
+<tspan x="15" y="110">          ....      .+</tspan>
+<tspan x="15" y="130">       .....,,....,...</tspan>
+<tspan x="15" y="150">       ..,,,,;;::i11;:,......   .</tspan>
+<tspan x="15" y="170">        .,:;;1L@@@@@@@@;:::..</tspan>
+<tspan x="15" y="190">        .,:t@@@@      @@@@;:,..</tspan>
+<tspan x="15" y="210">       .,;1@@            @@t:,.</tspan>
+<tspan x="15" y="230">      ..:1@                @i:,.</tspan>
+<tspan x="15" y="250"> ...,,:it0@                @t;,.</tspan>
+<tspan x="15" y="270"> ...,:;1C@@                @Ci:,..</tspan>
+<tspan x="15" y="290">.,:;i1fC8@@                @t;,...</tspan>
+<tspan x="15" y="310">,,,:::;itC8@@            @@ti;,..</tspan>
+<tspan x="15" y="330">....,,:;;;;i@@@@      @@@@i:,.....</tspan>
+<tspan x="15" y="350"> ..........::;i@@@@@@@@1:,,..</tspan>
+<tspan x="15" y="370">  . ..   .....:i11fCt;;:,.</tspan>
+<tspan x="15" y="390">     .       .,:::;i;,,,..     .</tspan>
+<tspan x="15" y="410">             .,,.,,::,....</tspan>
+<tspan x="15" y="430">             ......,,.</tspan>
+<tspan x="15" y="450">                  ....              .</tspan>
+<tspan x="15" y="470">           .      ..          .</tspan>
+<tspan x="15" y="490">   .</tspan>
+</text>
+<text class="text f f23" style="animation-delay: 3.45s">
+<tspan x="15" y="30">                      +</tspan>
+<tspan x="15" y="50">                         ++          .</tspan>
+<tspan x="15" y="70">    +</tspan>
+<tspan x="15" y="90">           .                        +</tspan>
+<tspan x="15" y="110">                    .+</tspan>
+<tspan x="15" y="130">            ...   .......</tspan>
+<tspan x="15" y="150">        .....,:,,,::;ii:,....</tspan>
+<tspan x="15" y="170">         .,::;t@@@@@@@@fi::..</tspan>
+<tspan x="15" y="190">        ..,i@@@@      @@@@;:,..</tspan>
+<tspan x="15" y="210">       .,:1@@            @@t:,.</tspan>
+<tspan x="15" y="230">      ..:i@                @i:,..</tspan>
+<tspan x="15" y="250">  ...,:;tG@                @f;,.</tspan>
+<tspan x="15" y="270"> ...,:;1L@@                @0t;:,..</tspan>
+<tspan x="15" y="290">.,,:;i1fC8@                @Li;:,,...</tspan>
+<tspan x="15" y="310">...,,,:;ifG@@            @@Lti;,...</tspan>
+<tspan x="15" y="330">  ...,,::::;@@@@      @@@@i:,,,,,...</tspan>
+<tspan x="15" y="350">  ...... ..,:;1@@@@@@@@1:,,,..</tspan>
+<tspan x="15" y="370">  . ..    ...,;tttC0fi;;,.</tspan>
+<tspan x="15" y="390">     .      .,:;;;1ti:,,,.     .</tspan>
+<tspan x="15" y="410">            ..,,,:;;:,....</tspan>
+<tspan x="15" y="430">            .....,,:,..</tspan>
+<tspan x="15" y="450">             ......,..              .</tspan>
+<tspan x="15" y="470">           .      ...         .</tspan>
+<tspan x="15" y="490">   .</tspan>
+</text>
+<text>
+<tspan x="405" y="30"><tspan class="text">arjun@kale </tspan><tspan class="cc">─────────────────────────────────────────────────</tspan></tspan>
+<tspan x="405" y="50"><tspan class="cc">. </tspan><tspan class="key">OS:</tspan><tspan class="cc"> ....................................... </tspan><tspan class="value">Linux, Android</tspan></tspan>
+<tspan x="405" y="70"><tspan class="cc">. </tspan><tspan class="key">Host:</tspan><tspan class="cc"> ...................... </tspan><tspan class="value">MIT Chhatrapati Sambhajinagar</tspan></tspan>
+<tspan x="405" y="90"><tspan class="cc">. </tspan><tspan class="key">Kernel:</tspan><tspan class="cc"> .................. </tspan><tspan class="value">Computer Science, class of 2028</tspan></tspan>
+<tspan x="405" y="110"><tspan class="cc">. </tspan><tspan class="key">Role:</tspan><tspan class="cc"> ........................................ </tspan><tspan class="value">AI Engineer</tspan></tspan>
+<tspan x="405" y="150"><tspan class="cc">. </tspan><tspan class="key">Languages:</tspan><tspan class="cc"> ......... </tspan><tspan class="value">Python, TypeScript, Rust, Kotlin, C++</tspan></tspan>
+<tspan x="405" y="170"><tspan class="cc">. </tspan><tspan class="key">Stack.Backend:</tspan><tspan class="cc"> ........ </tspan><tspan class="value">FastAPI, PostgreSQL, Redis, Docker</tspan></tspan>
+<tspan x="405" y="190"><tspan class="cc">. </tspan><tspan class="key">Stack.Frontend:</tspan><tspan class="cc"> ....... </tspan><tspan class="value">Next.js, React, Tailwind, Three.js</tspan></tspan>
+<tspan x="405" y="230"><tspan class="cc">. </tspan><tspan class="key">Projects.Desktop:</tspan><tspan class="cc"> ........................ </tspan><tspan class="value">HyperLink, Voxy</tspan></tspan>
+<tspan x="405" y="250"><tspan class="cc">. </tspan><tspan class="key">Projects.Web:</tspan><tspan class="cc"> ........................ </tspan><tspan class="value">SatQuery, A.E.G.I.S</tspan></tspan>
+<tspan x="405" y="270"><tspan class="cc">. </tspan><tspan class="key">Projects.Hardware:</tspan><tspan class="cc"> ........................... </tspan><tspan class="value">DreamVision</tspan></tspan>
+<tspan x="405" y="290"><tspan class="text">- Contact </tspan><tspan class="cc">──────────────────────────────────────────────────</tspan></tspan>
+<tspan x="405" y="310"><tspan class="cc">. </tspan><tspan class="key">Email:</tspan><tspan class="cc"> ....................... </tspan><tspan class="value">connectwitharjun7@gmail.com</tspan></tspan>
+<tspan x="405" y="330"><tspan class="cc">. </tspan><tspan class="key">LinkedIn:</tspan><tspan class="cc"> ...................................... </tspan><tspan class="value">kalearjun</tspan></tspan>
+<tspan x="405" y="350"><tspan class="cc">. </tspan><tspan class="key">X:</tspan><tspan class="cc"> ............................................ </tspan><tspan class="value">kalearjun7</tspan></tspan>
+<tspan x="405" y="370"><tspan class="text">- GitHub Stats </tspan><tspan class="cc">─────────────────────────────────────────────</tspan></tspan>
+<tspan x="405" y="390"><tspan class="cc">. </tspan><tspan class="key">Repos:</tspan><tspan class="cc"> .... </tspan><tspan class="value">15 {Contributed: 19}</tspan><tspan class="cc"> | </tspan><tspan class="key">Stars:</tspan><tspan class="cc"> .............. </tspan><tspan class="value">7</tspan></tspan>
+<tspan x="405" y="410"><tspan class="cc">. </tspan><tspan class="key">Commits:</tspan><tspan class="cc"> ................... </tspan><tspan class="value">253</tspan><tspan class="cc"> | </tspan><tspan class="key">Followers:</tspan><tspan class="cc"> ......... </tspan><tspan class="value">97</tspan></tspan>
+<tspan x="405" y="430"><tspan class="cc">. </tspan><tspan class="key">Lines of Code on GitHub:</tspan><tspan class="cc"> . </tspan><tspan class="value">200,177 ( </tspan><tspan class="add">258,754++</tspan><tspan class="value">, </tspan><tspan class="del">58,577--</tspan><tspan class="value"> )</tspan></tspan>
+</text></svg>
