@@ -1,51 +1,28 @@
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Hi+👋+I'm+Arjun+Kale;Welcome+to+my+GitHub+Profile!&center=true&width=380&height=50">
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg"><img src="./assets/header-light.svg" width="100%" alt="Arjun Kale, AI engineer, B.Tech CSE ’28. I build multi-agent LLM systems, and the models, backends and protocols around them."></picture>
 
----
+<a href="https://www.linkedin.com/in/kalearjun"><img src="./assets/link-linkedin-light.svg#gh-light-mode-only" alt="LinkedIn"></a><a href="https://www.linkedin.com/in/kalearjun"><img src="./assets/link-linkedin-dark.svg#gh-dark-mode-only" alt="LinkedIn"></a>&nbsp;&nbsp;&nbsp;<a href="https://x.com/kalearjun7"><img src="./assets/link-x-light.svg#gh-light-mode-only" alt="X"></a><a href="https://x.com/kalearjun7"><img src="./assets/link-x-dark.svg#gh-dark-mode-only" alt="X"></a>&nbsp;&nbsp;&nbsp;<a href="mailto:connectwitharjun7@gmail.com"><img src="./assets/link-email-light.svg#gh-light-mode-only" alt="Email"></a><a href="mailto:connectwitharjun7@gmail.com"><img src="./assets/link-email-dark.svg#gh-dark-mode-only" alt="Email"></a>
 
-## 👨‍💻 About Me
-I'm a passionate **CS Student** with a strong foundation in **Web Backend Developer** and **RAG Application**.  
-My expertise includes:
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/section-work-dark.svg"><img src="./assets/section-work-light.svg" width="100%" alt="Selected work"></picture>
+<a href="https://github.com/arjun-kale/hyperlink"><img src="./assets/work-hyperlink-light.svg#gh-light-mode-only" width="100%" alt="HyperLink: your Android phone on your Linux desktop over one QUIC / TLS 1.3 tunnel. Rust, Kotlin."></a><a href="https://github.com/arjun-kale/hyperlink"><img src="./assets/work-hyperlink-dark.svg#gh-dark-mode-only" width="100%" alt="HyperLink: your Android phone on your Linux desktop over one QUIC / TLS 1.3 tunnel. Rust, Kotlin."></a>
+<a href="https://github.com/arjun-kale/satquery"><img src="./assets/work-satquery-light.svg#gh-light-mode-only" width="100%" alt="SatQuery AI: plain-language questions over satellite imagery, LLaVA-1.5 tuned with QLoRA. Python, Next.js."></a><a href="https://github.com/arjun-kale/satquery"><img src="./assets/work-satquery-dark.svg#gh-dark-mode-only" width="100%" alt="SatQuery AI: plain-language questions over satellite imagery, LLaVA-1.5 tuned with QLoRA. Python, Next.js."></a>
+<a href="https://github.com/arjun-kale/sql-analyst"><img src="./assets/work-sql-analyst-light.svg#gh-light-mode-only" width="100%" alt="SQLAnalyst-Env: an RL environment where an agent works as a BI analyst against a live database. Python, OpenEnv."></a><a href="https://github.com/arjun-kale/sql-analyst"><img src="./assets/work-sql-analyst-dark.svg#gh-dark-mode-only" width="100%" alt="SQLAnalyst-Env: an RL environment where an agent works as a BI analyst against a live database. Python, OpenEnv."></a>
+<a href="https://github.com/arjun-kale/Invincible"><img src="./assets/work-arex-light.svg#gh-light-mode-only" width="100%" alt="AREX Agentic: real-time multi-agent emergency dispatch on a Redis event bus. FastAPI, PostGIS."></a><a href="https://github.com/arjun-kale/Invincible"><img src="./assets/work-arex-dark.svg#gh-dark-mode-only" width="100%" alt="AREX Agentic: real-time multi-agent emergency dispatch on a Redis event bus. FastAPI, PostGIS."></a>
+<a href="https://github.com/arjun-kale/aegis"><img src="./assets/work-aegis-light.svg#gh-light-mode-only" width="100%" alt="A.E.G.I.S: agent-native 3D robotics workbench on W3C WebMCP with human-approved motion. TypeScript, Three.js."></a><a href="https://github.com/arjun-kale/aegis"><img src="./assets/work-aegis-dark.svg#gh-dark-mode-only" width="100%" alt="A.E.G.I.S: agent-native 3D robotics workbench on W3C WebMCP with human-approved motion. TypeScript, Three.js."></a>
+<a href="https://github.com/arjun-kale/voxy"><img src="./assets/work-voxy-light.svg#gh-light-mode-only" width="100%" alt="Voxy: offline voice typing for Linux, local transcription in 16 languages. Python, Vosk."></a><a href="https://github.com/arjun-kale/voxy"><img src="./assets/work-voxy-dark.svg#gh-dark-mode-only" width="100%" alt="Voxy: offline voice typing for Linux, local transcription in 16 languages. Python, Vosk."></a>
+<a href="https://github.com/arjun-kale/Omega"><img src="./assets/work-dreamvision-light.svg#gh-light-mode-only" width="100%" alt="DreamVision, ETL Enduraverse 2026 winner: real-time thermal anomaly detection on an ESP32-S3. C++."></a><a href="https://github.com/arjun-kale/Omega"><img src="./assets/work-dreamvision-dark.svg#gh-dark-mode-only" width="100%" alt="DreamVision, ETL Enduraverse 2026 winner: real-time thermal anomaly detection on an ESP32-S3. C++."></a>
 
-- 🚀 Building modern web applications  
-- 🗄️ Database design and management  
-- 📝 Documentation and content creation with Markdown  
-- ⚡ Automation and scripting with shell scripts  
-- 🌱 Continuously learning and exploring new technologies in **Web Development**, **App Development**, and **AI**  
-- 🎓 Currently pursuing a degree in Computer Science  
-- 📩 Reach me at: **[connectwitharjun7@gmail.com](mailto:connectwitharjun7@gmail.com)**  
-- 🌐 Portfolio: *Coming Soon*  
+<details>
+<summary><sub>MORE</sub></summary>
+<br>
 
----
+- [ChroniCare](https://github.com/arjun-kale/ChroniCare): AI health dashboard for vitals, with Gemini insights and a doctor view
+- [Queries War](https://github.com/arjun-kale/queries_war): timed SQL contest platform
+- [AI-Chat](https://github.com/arjun-kale/AI-Chat): chat with your PDFs and images using LangChain, ChromaDB and Gemini
 
-## 🛠️ Skills  
+</details>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/section-recognition-dark.svg"><img src="./assets/section-recognition-light.svg" width="100%" alt="Recognition"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/recognition-dark.svg"><img src="./assets/recognition-light.svg" width="100%" alt="Recognition: Winner, ETL Enduraverse 2026 with DreamVision. Competed in the Meta PyTorch OpenEnv Hackathon with SQLAnalyst-Env. Accepted to Built with Claude: Life Sciences with Claim Robustness Auditor. Selected for the Google DeepMind Bangalore Hackathon and the USAII Global AI Hackathon. Now: Project Engineer at fastX Studio, Jun to Dec 2026."></picture>
 
----
-
-## 🤝 Connect with Me  
-
-<p align="center">
-  <a href="https://github.com/arjun-kale">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/_arjunkale777">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-</p>
-
----
-
-<p align="center">  
-  <img src="https://komarev.com/ghpvc/?username=arjun-kale&label=Profile%20views&color=blue&style=flat" alt="Profile Views" />  
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/section-toolkit-dark.svg"><img src="./assets/section-toolkit-light.svg" width="100%" alt="Toolkit"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/toolkit-dark.svg"><img src="./assets/toolkit-light.svg" width="100%" alt="Toolkit. Languages: Python, TypeScript, Rust, Kotlin, C++. AI: LangGraph, Gemini, Groq, LLaVA with QLoRA. Backend: FastAPI, PostgreSQL, PostGIS, Redis, Docker. Frontend: Next.js, React, Tailwind, Three.js."></picture>
