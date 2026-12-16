@@ -66,10 +66,6 @@ WORK = [
          "Your Android phone on your Linux desktop, over one QUIC / TLS 1.3 tunnel.", "Rust · Kotlin"),
     Work("satquery", "SatQuery AI", "https://github.com/arjun-kale/satquery",
          "Plain-language questions over satellite imagery. LLaVA-1.5 tuned with QLoRA.", "Python · Next.js"),
-    Work("sql-analyst", "SQLAnalyst-Env", "https://github.com/arjun-kale/sql-analyst",
-         "An RL environment where an agent works as a BI analyst against a live DB.", "Python · OpenEnv"),
-    Work("arex", "AREX Agentic", "https://github.com/arjun-kale/Invincible",
-         "Real-time multi-agent emergency dispatch on a Redis event bus.", "FastAPI · PostGIS"),
     Work("aegis", "A.E.G.I.S", "https://github.com/arjun-kale/aegis",
          "Agent-native 3D robotics workbench on W3C WebMCP, human-approved motion.", "TypeScript · Three.js"),
     Work("voxy", "Voxy", "https://github.com/arjun-kale/voxy",
@@ -77,16 +73,6 @@ WORK = [
     Work("dreamvision", "DreamVision", "https://github.com/arjun-kale/Omega",
          "Real-time thermal anomaly detection on an ESP32-S3 with a live heatmap.", "C++ · ESP32-S3", "Winner"),
 ]
-
-RECOGNITION = [
-    ("Winner", "ETL Enduraverse 2026", "DreamVision"),
-    ("Competed", "Meta PyTorch OpenEnv Hackathon", "SQLAnalyst-Env"),
-    ("Accepted", "Built with Claude: Life Sciences", "Claim Robustness Auditor"),
-    ("Selected", "Google DeepMind Bangalore Hackathon", ""),
-    ("Selected", "USAII Global AI Hackathon", ""),
-]
-
-NOW = ("Project Engineer", "fastX Studio, AI client services", "Jun – Dec 2026")
 
 TOOLKIT = [
     ("Languages", ["Python", "TypeScript", "Rust", "Kotlin", "C++"]),
@@ -122,7 +108,8 @@ class Font:
         opts.layout_features = ["kern", "liga", "calt"]
         opts.name_IDs = []
         opts.notdef_outline = True
-        font = TTFont(self.path)
+        # Keep head.modified from the source font so rebuilds are byte-identical.
+        font = TTFont(self.path, recalcTimestamp=False)
         sub = subset.Subsetter(opts)
         sub.populate(text=chars + " ")
         sub.subset(font)
@@ -265,31 +252,6 @@ def work_row(i: int, item: Work) -> Svg:
     return s
 
 
-def recognition() -> Svg:
-    rows = len(RECOGNITION) + 1
-    row_h = 48
-    s = Svg(rows * row_h + 1, "Recognition: " + "; ".join(f"{a} — {b}" for a, b, _ in RECOGNITION))
-    entries = [(k, t, d, k == "Winner") for k, t, d in RECOGNITION]
-    for i, (kind, title, detail, hot) in enumerate(entries):
-        y = i * row_h
-        s.rule(y)
-        if hot:
-            s.raw(f'<circle class="accent" cx="3" cy="{y + 25:g}" r="3"/>')
-        s.text(14 if hot else 0, y + 30, kind, "fg" if hot else "muted", size=14, weight=500)
-        title_w = s.text(160, y + 30, title, "fg", size=15.5, weight=500)
-        if detail:
-            d_w = s.text(W, y + 30, detail, "muted", size=14, anchor="end")
-            assert 160 + title_w + 24 < W - d_w, title
-    y = len(entries) * row_h
-    s.rule(y)
-    s.text(0, y + 30, "Now", "muted", size=14, weight=500)
-    t_w = s.text(160, y + 30, f"{NOW[0]}, {NOW[1]}", "fg", size=15.5, weight=500)
-    d_w = s.text(W, y + 30, NOW[2], "muted", size=14, anchor="end")
-    assert 160 + t_w + 24 < W - d_w
-    s.rule(rows * row_h)
-    return s
-
-
 def toolkit() -> Svg:
     cols = len(TOOLKIT)
     col_w = W / cols
@@ -314,7 +276,6 @@ def main() -> None:
         svg, width = link(label)
         write(f"link-{slug}", svg, width)
     write("section-work", section("Selected work"))
-    write("section-recognition", section("Recognition"))
     write("section-toolkit", section("Toolkit"))
     for i, item in enumerate(WORK, 1):
         row = work_row(i, item)
@@ -322,7 +283,6 @@ def main() -> None:
             row.height += 1
             row.rule(92)
         write(f"work-{item.slug}", row)
-    write("recognition", recognition())
     write("toolkit", toolkit())
     total = sum(p.stat().st_size for p in OUT.glob("*.svg"))
     print(f"wrote {len(list(OUT.glob('*.svg')))} svgs, {total / 1024:.0f} KiB")
