@@ -2,7 +2,7 @@
 # requires-python = ">=3.12"
 # dependencies = ["fonttools>=4.55", "brotli>=1.1"]
 # ///
-"""Generate the profile README's SVGs, one light and one dark file per graphic.
+"""Generate the profile README's SVGs: one theme-adaptive file per graphic.
 
 Run from the repo root:  uv run scripts/build.py
 
@@ -170,8 +170,14 @@ class Svg:
             'fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>'
         )
 
-    def render(self, theme: str) -> str:
-        t = THEMES[theme]
+    def render(self, width: int = W) -> str:
+        def palette(t: dict[str, str]) -> str:
+            return (
+                f".fg {{ fill: {t['fg']}; }} .muted {{ fill: {t['muted']}; }} .faint {{ fill: {t['faint']}; }}"
+                f".accent {{ fill: {t['accent']}; }} .rule {{ stroke: {t['rule']}; }}"
+                f".faint-stroke {{ stroke: {t['faint']}; }}"
+            )
+
         motion = ""
         if self.motion:
             motion = (
@@ -184,19 +190,22 @@ class Svg:
                 "@keyframes draw { to { stroke-dashoffset: 0; } }"
                 "}"
             )
+        # One file serves both themes. An SVG in <img> resolves prefers-color-scheme
+        # against the embedding page's color-scheme, which GitHub sets from the
+        # viewer's GitHub theme, so this tracks GitHub and not only the OS.
         style = (
             f"@font-face {{ font-family: 'Geist'; font-weight: 100 900; "
             f"src: url({GEIST.data_uri(''.join(sorted(self.chars)))}) format('woff2'); }}"
             "text { font-family: 'Geist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif; "
             "font-kerning: normal; }"
-            f".fg {{ fill: {t['fg']}; }} .muted {{ fill: {t['muted']}; }} .faint {{ fill: {t['faint']}; }}"
-            f".accent {{ fill: {t['accent']}; }} .rule {{ stroke: {t['rule']}; stroke-width: 1; fill: none; }}"
-            f".faint-stroke {{ stroke: {t['faint']}; }} .fg-stroke {{ stroke: {t['fg']}; }}"
+            ".rule { stroke-width: 1; fill: none; }"
+            + palette(THEMES["light"])
+            + "@media (prefers-color-scheme: dark) {" + palette(THEMES["dark"]) + "}"
             + motion
         )
         h = f"{self.height:g}"
         return (
-            f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{h}" viewBox="0 0 {W} {h}" '
+            f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{h}" viewBox="0 0 {width} {h}" '
             f'role="img" aria-label="{escape(self.label)}">'
             f"<title>{escape(self.label)}</title><style>{style}</style>"
             + "".join(self.parts)
@@ -204,9 +213,8 @@ class Svg:
         )
 
 
-def write(name: str, svg: Svg) -> None:
-    for theme in THEMES:
-        (OUT / f"{name}-{theme}.svg").write_text(svg.render(theme), encoding="utf-8")
+def write(name: str, svg: Svg, width: int = W) -> None:
+    (OUT / f"{name}.svg").write_text(svg.render(width), encoding="utf-8")
 
 
 # ── Graphics ──
@@ -304,10 +312,7 @@ def main() -> None:
     write("header", header())
     for slug, label, _ in LINKS:
         svg, width = link(label)
-        for theme in THEMES:
-            text = svg.render(theme).replace(f'width="{W}"', f'width="{width}"', 1)
-            text = text.replace(f'viewBox="0 0 {W} ', f'viewBox="0 0 {width} ', 1)
-            (OUT / f"link-{slug}-{theme}.svg").write_text(text, encoding="utf-8")
+        write(f"link-{slug}", svg, width)
     write("section-work", section("Selected work"))
     write("section-recognition", section("Recognition"))
     write("section-toolkit", section("Toolkit"))
